@@ -8,7 +8,7 @@ Tanah pekarangan bersertifikat **SHM Pekarangan** (bukan tanah perkebunan) di Ke
 **Halaman lengkap: [mhadidi31.github.io/tanah-kotabumi](https://mhadidi31.github.io/tanah-kotabumi/)**
 **Lokasi: [Google Maps](https://maps.app.goo.gl/T2Pfc4oyth94mLgZ6)**
 
-![Foto udara lahan](img/01-udara.jpg)
+![Tanah 1.253 m2 Kebon 5 Kotabumi](img/og-tanah.jpg)
 
 ## Keunggulan
 
