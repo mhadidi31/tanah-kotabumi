@@ -5,7 +5,7 @@
 Tanah pekarangan bersertifikat **SHM Pekarangan** (bukan tanah perkebunan) di Kebon 5, Kotabumi, Lampung Utara — setelah Dinas Perikanan Kolam UPR.
 
 **WhatsApp: [0858-8885-4212](https://wa.me/6285888854212?text=Halo%2C%20saya%20mau%20tanya%20tanah%201.253%20m%C2%B2%20di%20Kebon%205%20Kotabumi.%20Apakah%20masih%20dijual%3F)**
-**Halaman lengkap: [mhadidi31.github.io/tanah-kotabumi](https://mhadidi31.github.io/tanah-kotabumi/)**
+**Halaman lengkap: [tanah.hukumsiber.my.id](https://tanah.hukumsiber.my.id/)**
 **Lokasi: [Google Maps](https://maps.app.goo.gl/T2Pfc4oyth94mLgZ6)**
 
 ![Tanah 1.253 m2 Kebon 5 Kotabumi](img/og-tanah.jpg)
